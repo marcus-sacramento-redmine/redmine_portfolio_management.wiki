@@ -6,8 +6,7 @@
 
 ````
 Vagrant.configure(VAGRANTFILE_API_VERSION) do |config|
-  #config.vm.box = "hashicorp/precise64"
-  config.vm.box = "onozaty/redmine-3.0"
+  config.vm.box = "onozaty/redmine-3.2"
   
   config.vm.provider "virtualbox" do |vb|
      # Mostrar a GUI da Máquina virtual ao inicializá-la

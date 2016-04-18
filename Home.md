@@ -1,5 +1,3 @@
-
-
 ## Configuração da Máquina de Desenvolvimento:
 
 ### Vagrant file:
@@ -28,4 +26,14 @@ Vagrant.configure(VAGRANTFILE_API_VERSION) do |config|
     end	
   end
 end
+````
+
+### Configuração extra para o ambiente de desenvolvimento:
+
+````
+yum install geany
+yum groupinstall "X Window System"
+yum install gnome-classic-session gnome-terminal nautilus-open-terminal control-center liberation-mono-fonts
+yum install xclip 
+yum install pgadmin3
 ````
